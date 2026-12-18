@@ -194,4 +194,6 @@ Figure 1: Decrypted HTTP/2 stream in Wireshark showing readable GET requests, st
 * Importing key log files into Wireshark to decrypt live traffic.
 
 * Filtering and reading HTTP/2 request headers, response codes, and data payloads.
+  
+* Filtering and reading HTTP/2 request headers, response codes, and data payloads.
 
